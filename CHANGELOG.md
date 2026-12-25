@@ -3,6 +3,10 @@
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and [Semantic Versioning](https://semver.org/).
 
+## 0.7.1
+
+Maintenance update to keep up with the latest Flutter versions.
+
 ## 0.7.0
 
 ### Breaking

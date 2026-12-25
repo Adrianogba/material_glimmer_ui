@@ -15,7 +15,9 @@
 
 A UI kit for Flutter apps: an app widget, a theme, a full token set and a widget
 library, picked the same way you pick Material or Cupertino. Everything is
-drawn, not shipped as assets, and the only dependency is Flutter itself.
+drawn, not shipped as assets, and the only dependency beyond Flutter is
+[`material_ui`](https://pub.dev/packages/material_ui), Flutter's own Material
+package.
 
 Surfaces are glass. Each one blurs and tints whatever is painted behind it
 rather than covering it, so the colour and movement underneath still come
@@ -84,14 +86,18 @@ instead of clashing with it.
 ## Install
 
 ```sh
-flutter pub add material_glimmer_ui
+flutter pub add material_glimmer_ui material_ui
 ```
+
+Needs Flutter 3.47 or newer. Import Material from `material_ui` rather than
+`package:flutter/material.dart`: their `ThemeData` are different types. If your
+app is still on the old import, stay on 0.7.0 until you migrate.
 
 ## Usage
 
 ```dart
-import 'package:flutter/material.dart';
 import 'package:material_glimmer_ui/material_glimmer_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 MaterialGlimmerApp(
   title: 'Bakery',
@@ -307,7 +313,7 @@ Minimum touch heights do not change with it. A medium button is 48, a large one
 
 ## Not done yet
 
-This is 0.7.0, and these are the edges. None of them is a surprise waiting to
+This is 0.7.1, and these are the edges. None of them is a surprise waiting to
 be found; they are listed here so you can decide whether they matter to you.
 
 - **Reduced motion is not honoured.** Nothing reads

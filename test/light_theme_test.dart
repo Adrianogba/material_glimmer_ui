@@ -1,9 +1,9 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_glimmer_ui/material_glimmer_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The light theme's whole failure mode, in one place.
 ///

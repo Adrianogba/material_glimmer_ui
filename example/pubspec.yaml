@@ -1,17 +1,18 @@
 name: material_glimmer_ui_example
 description: Gallery for material_glimmer_ui, showing every component in both themes.
 publish_to: none
-version: 0.6.0
+version: 0.7.1
 
 environment:
   sdk: ^3.6.0
-  flutter: ">=3.27.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
   material_glimmer_ui:
     path: ../
+  material_ui: ^1.4.0
 
 dev_dependencies:
   flutter_lints: ^6.0.0

@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_glimmer_ui/material_glimmer_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 Widget host(Widget child, {GlimmerScale scale = GlimmerScale.mobile}) {
   return MaterialApp(

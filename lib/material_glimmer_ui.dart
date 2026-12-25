@@ -4,7 +4,8 @@
 ///
 /// An app widget, a theme, a full token set and a widget library, picked the
 /// same way you pick Material or Cupertino. Everything is drawn rather than
-/// shipped as assets, and the only dependency is Flutter.
+/// shipped as assets, and the only dependency beyond Flutter is `material_ui`,
+/// Flutter's own Material package.
 ///
 /// Surfaces are glass: each one blurs and tints whatever is painted behind it
 /// rather than covering it. Focus is a lit edge that grows, brightens and turns

@@ -3,8 +3,8 @@ import 'dart:math' as math;
 import 'dart:ui' as ui show ImageFilter;
 import 'dart:ui' show lerpDouble;
 
-import 'package:flutter/material.dart';
 import 'package:flutter/physics.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'glimmer_depth.dart';
 import 'glimmer_entrance.dart';

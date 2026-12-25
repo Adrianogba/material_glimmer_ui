@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'glimmer_overscroll.dart';
 import 'glimmer_scrollbar.dart';
